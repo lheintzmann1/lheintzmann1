@@ -7,7 +7,7 @@ I build business applications, systems software, developer tools, and 3D engines
 - 🌍 Based in France — relocating to **Grenoble** for Sept. 2027
 - 🎯 Open to **Software / Web / App Development, Data, Information Systems & Industrial IT / Automation**
 - 💼 Experience: Software dev internship at **Adaris Avocats** (JS/PHP, SQL, Factur-X / UBL 2.1 e-invoicing); upcoming internship at **Le Marmiton** (Jan–Feb 2027, web, SQL, ERP/CRM)
-- 🌐 Portfolio: [lheintzmann1.github.io/lheintzmann1](https://lheintzmann1.github.io/lheintzmann1/)
+- 🌐 Portfolio: [lheintzmann1.github.io](https://lheintzmann1.github.io/)
 
 ---
 
@@ -53,7 +53,7 @@ I build business applications, systems software, developer tools, and 3D engines
 
 ## Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-lheintzmann1.github.io-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://lheintzmann1.github.io/lheintzmann1/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-lheintzmann1.github.io-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://lheintzmann1.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas_Heintzmann-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lheintzmann1)
 [![Email](https://img.shields.io/badge/Email-lheintzmann1%40disroot.org-334155?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:lheintzmann1@disroot.org)
 [![Codeberg](https://img.shields.io/badge/Codeberg-lheintzmann1-2185D0?style=for-the-badge&logo=codeberg&logoColor=white)](https://codeberg.org/lheintzmann1)
